@@ -1,17 +1,22 @@
 # Lolka
 
-Lolka bot project — Discord bot with Shapes.inc integration.
+Lolka is a Discord bot with Shapes.inc integration: it answers in Discord and forwards messages to a Shapes.inc room.
 
-## Overview
-
-Lolka is a Discord bot that integrates with Shapes.inc, enabling cross-platform interaction and command routing.
+## Features
+- Discord slash commands (for example `/ping`)
+- Forwarding messages to Shapes.inc with `!shapes <text>`
+- Configuration via environment variables
 
 ## Setup
+```bash
+npm install
+cp .env.example .env
+npm start
+```
 
-1. Clone the repository
-2. Configure your Discord bot token and Shapes.inc connection
-3. Run the bot
+## Structure
+- `src/index.js` - entry point, command registration
+- `src/shapes.js` - sending messages to Shapes.inc
 
 ## License
-
 MIT
